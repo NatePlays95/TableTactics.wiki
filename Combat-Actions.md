@@ -2,7 +2,7 @@
 Standard action.
 - MGT - 1d6
 
-After making a melee attack, unless specified by a skill (like Canter), the character *must* face towards its target.
+After making a melee attack, unless otherwise specified by a Skill, the character *must* face towards its target.
 
 ### Ranged Attack
 Standard action.
