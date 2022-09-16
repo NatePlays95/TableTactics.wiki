@@ -15,4 +15,4 @@ To determine if a character can see a specific tile (i.e. a Flash spell), assumi
 - if the tile is exactly to the side of the character, they can see it
 - if the tile is in front of the character, even diagonally, they can see it.
 
-
+[Very helpful and descriptive image]
