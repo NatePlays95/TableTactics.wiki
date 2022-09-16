@@ -1,2 +1,1 @@
 - Stun: Coin Flip to apply the "Stunned" status on target. Stunned characters skip their next turn, removing the status.
-- Weakly (weapon)
