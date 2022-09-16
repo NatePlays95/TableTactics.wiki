@@ -1,4 +1,8 @@
 ## Anatomy of a Character
+
+### Level and XP
+Level indicates how experienced the character is in combat, starting at 1. Level can be increased by reaching certain milestones of experience points, or XP, gained in combat. You start with 0 XP.
+
 ### Ability Scores
 Characters have six [Abilities](https://github.com/NatePlays95/TableTactics/wiki/Abilities#ability-descriptions), and for each, an Ability Score ranging from 1 to 12. The abilities include Health, Might, Senses, Intellect, Charisma and Agility.
 
