@@ -19,3 +19,4 @@ Also, the starting Job for that character may include ability bonuses and penalt
 
 ## On Leveling Up
 Add 1 point to any ability score. Recalculate capabilities as needed.
+Getting a new Job doesn't grant you its ability bonuses or penalties.
