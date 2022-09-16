@@ -1,0 +1,15 @@
+## Anatomy of a Character
+### Ability Scores
+Characters have six [Abilities](https://github.com/NatePlays95/TableTactics/wiki/Abilities#ability-descriptions), and for each, an Ability Score ranging from 1 to 12. The abilities include Health, Might, Senses, Intellect, Charisma and Agility.
+
+### Hit Points
+Referred here as HP, they determine how much damage the character can take in combat. Current HP and Maximum HP are two separate numbers.
+
+### Capabilities
+Other combat information that can be obtained from Abilities.
+|Capability|Formula|Description
+|-|-|-|
+|Move Speed|1+floor(AGI/2)|Maximum amount of tiles you can move through in combat|
+|Passive Perception|SEN-2|Difficulty for characters to hide in your Perception Range|
+|Perception Range|2xSEN|How many tiles away you can hear or notice something hidden|
+|Breath|HEA+2|How many turns holding your breath before you take damage|
