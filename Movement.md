@@ -17,7 +17,7 @@ Characters can walk through tiles occupied by allied characters (but can't stop 
 
 Characters cannot normally walk through tiles occupied by fiends or neutral parties, unless the other character is Incapacitated or Defeated.
 
-
+Very small objects, like a sword or a doll, won't impede movement. Small but dangerous objects, like a broken lamp or caltrop will make that terrain Difficult Terrain. Bigger objects like crates, barrels or furniture may impede passage or require climbing.
 
 Some objects can impose alternative movement paths:
 - Low Barrier: sitting between two tiles. A character can jump over it by paying an extra 2 Move for that step.
