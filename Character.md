@@ -17,6 +17,6 @@ Other combat information that can be obtained from Abilities.
 |Capability|Formula|Description
 |-|-|-|
 |Move Speed|1+floor(AGI/2)|Maximum amount of tiles you can move through in combat|
-|Passive Perception|SEN-2|Difficulty for characters to hide in your Perception Range|
+|Passive Perception|1+floor(SEN/2)|Difficulty for characters to hide in your Perception Range|
 |Perception Range|2xSEN|How many tiles away you can hear or notice something hidden|
 |Breath|HEA+2|How many turns holding your breath before you take damage|
