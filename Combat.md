@@ -1,9 +1,10 @@
 
 ###
 Each character in combat acts in the following order:
-1. Make a Resolve Action
+1. Make a Setup Action
 2. Make a Movement Action
 3. Make a Standard Action
+4. Change facing direction, if possible
 
 > Q: _"Why can't I move after an action?"_
 
