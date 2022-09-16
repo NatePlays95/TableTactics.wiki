@@ -2,7 +2,7 @@
 ###
 Each character in combat acts in the following order:
 1. Make a [Movement Action](https://github.com/NatePlays95/TableTactics/wiki/Movement)
-2. Make a Standard Action
+2. Make a [Standard Action](https://github.com/NatePlays95/TableTactics/wiki/Combat_Actions)
 3. Change facing direction, if possible
 
 > Q: _"Why can't I move after an action?"_
