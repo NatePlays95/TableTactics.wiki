@@ -7,7 +7,7 @@ This value can be increased or decreased by buffs, status effects and skills.
 Generally, every 1 tile costs 1 Move to move through.
 
 ### Terrain Types
-There are generally X types of terrain that can influence movement cost between tiles:
+There are generally 3 types of terrain that can influence movement cost between tiles:
 - Difficult Terrain: costs **2 Move** to step onto. Any terrain that needs some caution when stepping through, like snow, rubble or forest grounds.
 - Slow Terrain: costs **3 Move** to step onto. Any terrain that actively slows you down, like shallow water, or mud.
 - Dangerous Terrain: costs **2 Move** to step onto, but a character may instead choose to lose **1HP** from damage to walk over a single Dangerous Terrain for **1 Move**. These may also trigger effects when starting a turn on them.
