@@ -1,1 +1,2 @@
-- Stun: Coin Flip > apply the "Stunned" status. Stunned characters skip their next turn, removing the status.
+- Stun: Coin Flip to apply the "Stunned" status on target. Stunned characters skip their next turn, removing the status.
+- Weakly (weapon)
