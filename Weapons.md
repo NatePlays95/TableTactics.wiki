@@ -1,5 +1,5 @@
 ### Weapon Range
-Weapons can be either Melee, Ranged and Versatile, which dictates which [Abilities] are used for damage, and their attack range. 
+Weapons can be either Melee, Ranged and Versatile, which dictates which [Abilities](https://github.com/NatePlays95/TableTactics/wiki/Abilities) are used for damage, and their attack range. 
 
 
 
