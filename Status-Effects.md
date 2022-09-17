@@ -1,8 +1,9 @@
 ### General Status Effects
 These represent states that may be achieved through maneuvers, skills or roleplay. They can be referenced by Special Status Effects.
-- **Collapsed**: Character falls on the ground, unable to move. This character doesn't block enemy movement through its tile (treat the tile as Difficult Terrain), but enemies can't stand on the tile. The character stands up on their next turn.
 
-- Defenseless: Character can't dodge or block any attacks. All melee attacks are considered [Backstabs]. Recover at the start of their next turn.
+- **Collapsed/Flat-footed**: Character falls on the ground, unable to move. This character doesn't block enemy movement through its tile (treat the tile as Difficult Terrain), but enemies can't stand on the tile. The character stands up on their next turn.
+
+- **Defenseless**: Character can't dodge or block any attacks. All melee attacks are considered [Backstabs]. Recover at the start of their next turn.
 
 - **Prone**: Character crawls with their body low to the ground. Movement is halved, rounded down, minimum of 1. Character may choose to stand up **after** their movement action.
 
