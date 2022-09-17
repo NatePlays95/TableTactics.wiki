@@ -25,7 +25,9 @@ Other combat information that can be obtained from Abilities.
 
 ---
 ## Creating a Player Character
-- Set Level to 1 and XP to 0.
-- Roll 6 Ability scores. You should distribute them as you see fit, but rolling in order is also allowed.
-- Pick a Job from the Job List, and apply its Ability bonuses and penalties.
-- Calculate your capabilities.
+0. Choose a name, gender, age, region and other personal data.
+1. Set Level to 1 and XP to 0.
+2. Roll 6 [Ability](https://github.com/NatePlays95/TableTactics/wiki/Abilities#ability-descriptions) scores, each is 2d6 drop highest, ignore 1s.
+You should distribute them as you see fit, but rolling in order is also allowed.
+3. Pick a Job from the Job List, and apply its bonuses and penalties to Abilities.
+4. Calculate your capabilities.
