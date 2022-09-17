@@ -14,9 +14,18 @@ Referred here as HP, they determine how much damage the character can take in co
 
 ### Capabilities
 Other combat information that can be obtained from Abilities.
-|Capability|Formula|Description
+|Capability|Formula|Description|
 |-|-|-|
 |Move Speed|1+floor(AGI/2)|Maximum amount of tiles you can move through in combat|
 |Passive Perception|1+floor(SEN/2)|Difficulty for characters to hide in your Perception Range|
 |Perception Range|2xSEN|How many tiles away you can hear or notice something hidden|
 |Breath|HEA+2|How many turns holding your breath before you take damage|
+
+
+
+---
+## Creating a Player Character
+- Set Level to 1 and XP to 0.
+- Roll 6 Ability scores. You should distribute them as you see fit, but rolling in order is also allowed.
+- Pick a Job from the Job List, and apply its Ability bonuses and penalties.
+- Calculate your capabilities.
