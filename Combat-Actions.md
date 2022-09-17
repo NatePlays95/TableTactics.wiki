@@ -22,4 +22,4 @@ Standard action. Choose an ally to offer help to. On their turn, as long as they
 
 > **Support**: Skill; your Help Ally action can now benefit as many allies as you want (each allied character only gets 1 re-roll).
 
-> **Protect**: Skill; choose an ally to protect. As long as they are adjacent to you, if the ally takes damage from an attack, you may instead redirect the damage to you. The effect then ends.
+> **Protect**: Skill; As a standard action, choose an ally to protect. As long as they are adjacent to you, if the ally takes damage from an attack, you may instead redirect the damage to you. The effect then ends.
