@@ -16,3 +16,10 @@ Drinking potions, using scrolls, pulling levers or picking up dropped items coun
 ### Seathe / Unseathe Weapons or Shields
 These don't take an action; instead, they're done automatically when making an attack, casting a spell or using a weapon skill.
 Once that action is done, however, you can't swap your equipment until your next turn.
+
+### Help Ally
+Standard action. Choose an ally to offer help to. On their turn, as long as they are adjacent to you, they can re-roll any 1 dice roll. The effect then ends.
+
+> **Support**: Skill; your Help Ally action can now benefit as many allies as you want (each allied character only gets 1 re-roll).
+
+> **Protect**: Skill; choose an ally to protect. As long as they are adjacent to you, if the ally takes damage from an attack, you may instead redirect the damage to you. The effect then ends.
