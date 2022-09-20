@@ -1,5 +1,13 @@
 ### Weapon Range
-Weapons can be either Melee, Ranged and Versatile, which dictates which [Abilities](https://github.com/NatePlays95/TableTactics/wiki/Abilities) are used for damage, and their attack range. 
+Weapons can be either Melee, Ranged and Versatile, which dictates which [Abilities](https://github.com/NatePlays95/TableTactics/wiki/Abilities) are used for damage, which [Attack Actions](https://github.com/NatePlays95/TableTactics/wiki/Combat-Actions) can be made and their attack range, or how many tiles far these weapons can hit. 
+
+Melee weapons always have 1 range, meaning you can only target adjacent enemies. When the weapon is followed by an "M" tag follows the weapon, it is a melee weapon. A "Sword +1" and an "Axe +2 M" are both melee weapons.
+
+Ranged weapons additionally have a Range List, shown as "[X, Y, Z]". X is the Minimum range the weapon can attack from, and also the beginning of its Effective range. Y is the end of the weapon's Effective range; attacking targets further than your effective damage will give you a -1 penalty to the roll. Z is the Maximum range, meaning you can't hit targets further than that.
+
+A "Bow +1 [2,3,5]" can't attack adjacent targets, is effective at 2 and 3 range, hits with a penalty at 4 and 5 range, and can't hit targets at 6 range or further. A Ranged Attack of range 1 is still a Ranged Attack for all purposes.
+
+Versatile weapons can be used to make Melee attacks and Ranged attacks. When a weapon has a "V" tag followed by a range list, it is a versatile weapon. A "Throwing Axe +0 V[1,1,3]" is a versatile weapon that can be used from 1 to 3 range. If the weapon has range 1 in its range, declare which attack action, Melee Attack or Ranged Attack, you're going to make before rolling.
 
 
 
