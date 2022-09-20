@@ -7,7 +7,7 @@ Ranged weapons additionally have a Range List, shown as "[X, Y, Z]". X is the Mi
 
 A "Bow +1 [2,3,5]" can't attack adjacent targets, is effective at 2 and 3 range, hits with a penalty at 4 and 5 range, and can't hit targets at 6 range or further. A Ranged Attack of range 1 is still a Ranged Attack for all purposes.
 
-Versatile weapons can be used to make Melee attacks and Ranged attacks. When a weapon has a "V" tag followed by a range list, it is a versatile weapon. A "Throwing Axe +0 V[1,1,3]" is a versatile weapon that can be used from 1 to 3 range. If the weapon has range 1 in its range, declare which attack action, Melee Attack or Ranged Attack, you're going to make before rolling.
+Versatile weapons can be used to make Melee attacks and Ranged attacks. When a weapon has a "V" tag followed by a range list, it is a versatile weapon. A "Throwing Axe +0 V[1,1,3]" is a versatile weapon that can be used from 1 to 3 range. If the weapon has range 1 in its range, declare which attack action, Melee Attack or Ranged Attack, you're going to make before rolling. Unless specified, you can't make a Melee attack from further than 1 range.
 
 
 
